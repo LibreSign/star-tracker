@@ -28,7 +28,7 @@
     "i18next-fs-backend": "^2.7.5"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.15"
   },
   "engines": {
     "node": "^22.0.0",
